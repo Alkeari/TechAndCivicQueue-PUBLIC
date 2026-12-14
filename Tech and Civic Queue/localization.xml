@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_TCQ_NAME">
+			<Text>Tech and Civic Queue</Text>
+		</Row>
+		<Row Tag="LOC_MODULE_TCQ_DESCRIPTION">
+			<Text>Hold Shift and click locked Technologies or Civics to queue several of them in order.</Text>
+		</Row>
+	</EnglishText>
+	<LocalizedText>
+		<Row Tag="LOC_MODULE_TCQ_DESCRIPTION" Language="de_DE">
+			<Text>Halte die Shift-Taste gedrückt und klicke auf gesperrte Technologien oder Ausrichtungen, um mehrere davon der Reihe nach in die Warteschlange zu stellen.</Text>
+		</Row>
+		<Row Tag="LOC_MODULE_TCQ_NAME" Language="de_DE">
+			<Text>Tech and Civic Queue</Text>
+		</Row>
+		<Row Tag="LOC_MODULE_TCQ_DESCRIPTION" Language="es_ES">
+			<Text>Mantén pulsada la tecla Mayúsculas y haz clic en tecnologías o principios bloqueados para ponerlos en cola en orden.</Text>
+		</Row>
+		<Row Tag="LOC_MODULE_TCQ_NAME" Language="es_ES">
+			<Text>Tech and Civic Queue</Text>
+		</Row>
+		<Row Tag="LOC_MODULE_TCQ_DESCRIPTION" Language="fr_FR">
+			<Text>Maintenez la touche Maj enfoncée et cliquez sur des technologies ou des dogmes verrouillés pour les mettre en file d'attente dans l'ordre.</Text>
+		</Row>
+		<Row Tag="LOC_MODULE_TCQ_NAME" Language="fr_FR">
+			<Text>Tech and Civic Queue</Text>
+		</Row>
+		<Row Tag="LOC_MODULE_TCQ_DESCRIPTION" Language="it_IT">
+			<Text>Tieni premuto Maiusc e clicca su tecnologie o progressi civici bloccati per metterne in coda diversi in ordine.</Text>
+		</Row>
+		<Row Tag="LOC_MODULE_TCQ_NAME" Language="it_IT">
+			<Text>Tech and Civic Queue</Text>
+		</Row>
+		<Row Tag="LOC_MODULE_TCQ_DESCRIPTION" Language="ja_JP">
+			<Text>Shiftキーを押しながらロックされた技術や社会制度をクリックすると、複数を順番に待ち行列に追加できます。</Text>
+		</Row>
+		<Row Tag="LOC_MODULE_TCQ_NAME" Language="ja_JP">
+			<Text>Tech and Civic Queue</Text>
+		</Row>
+		<Row Tag="LOC_MODULE_TCQ_DESCRIPTION" Language="ko_KR">
+			<Text>Shift 키를 누른 채 잠긴 기술이나 사회 제도를 클릭하면 여러 개를 순서대로 대기열에 추가할 수 있습니다.</Text>
+		</Row>
+		<Row Tag="LOC_MODULE_TCQ_NAME" Language="ko_KR">
+			<Text>Tech and Civic Queue</Text>
+		</Row>
+		<Row Tag="LOC_MODULE_TCQ_DESCRIPTION" Language="pl_PL">
+			<Text>Przytrzymaj Shift i klikaj zablokowane technologie lub idee, aby ustawić kilka z nich w kolejce w wybranej kolejności.</Text>
+		</Row>
+		<Row Tag="LOC_MODULE_TCQ_NAME" Language="pl_PL">
+			<Text>Tech and Civic Queue</Text>
+		</Row>
+		<Row Tag="LOC_MODULE_TCQ_DESCRIPTION" Language="pt_BR">
+			<Text>Segure Shift e clique em Tecnologias ou Cívicos bloqueados para colocar vários deles na fila em ordem.</Text>
+		</Row>
+		<Row Tag="LOC_MODULE_TCQ_NAME" Language="pt_BR">
+			<Text>Tech and Civic Queue</Text>
+		</Row>
+		<Row Tag="LOC_MODULE_TCQ_DESCRIPTION" Language="ru_RU">
+			<Text>Удерживайте Shift и щёлкайте по заблокированным технологиям или социальным институтам, чтобы поставить несколько из них в очередь по порядку.</Text>
+		</Row>
+		<Row Tag="LOC_MODULE_TCQ_NAME" Language="ru_RU">
+			<Text>Tech and Civic Queue</Text>
+		</Row>
+		<Row Tag="LOC_MODULE_TCQ_DESCRIPTION" Language="zh_Hans_CN">
+			<Text>按住Shift键并点击被锁定的科技或市政，即可按顺序将多个项目加入队列。</Text>
+		</Row>
+		<Row Tag="LOC_MODULE_TCQ_NAME" Language="zh_Hans_CN">
+			<Text>Tech and Civic Queue</Text>
+		</Row>
+		<Row Tag="LOC_MODULE_TCQ_DESCRIPTION" Language="zh_Hant_HK">
+			<Text>按住Shift鍵並點擊被鎖定的科技或市政，即可依序將多個項目加入佇列。</Text>
+		</Row>
+		<Row Tag="LOC_MODULE_TCQ_NAME" Language="zh_Hant_HK">
+			<Text>Tech and Civic Queue</Text>
+		</Row>
+	</LocalizedText>
+</Database>

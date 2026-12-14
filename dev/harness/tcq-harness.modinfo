@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Mod id="tcq_harness" version="1"
+	xmlns="ModInfo">
+	<Properties>
+		<Name>TCQ Harness (dev only)</Name>
+		<Description>Development test driver for Tech and Civic Queue. Never published.</Description>
+		<Authors>Alkeari</Authors>
+		<Package>Mod</Package>
+		<AffectsSavedGames>0</AffectsSavedGames>
+	</Properties>
+	<Dependencies>
+		<Mod id="base-standard" title="LOC_MODULE_BASE_STANDARD_NAME" />
+		<Mod id="tech_and_civic_queue" title="Tech and Civic Queue" />
+	</Dependencies>
+	<ActionCriteria>
+		<Criteria id="always">
+			<AlwaysMet />
+		</Criteria>
+	</ActionCriteria>
+	<ActionGroups>
+		<ActionGroup id="tcq-harness-shell" scope="shell" criteria="always">
+			<Properties>
+				<LoadOrder>200</LoadOrder>
+			</Properties>
+			<Actions>
+				<UIScripts>
+					<Item>ui/harness-shell.js</Item>
+				</UIScripts>
+			</Actions>
+		</ActionGroup>
+		<ActionGroup id="tcq-harness-game" scope="game" criteria="always">
+			<Properties>
+				<LoadOrder>200</LoadOrder>
+			</Properties>
+			<Actions>
+				<UpdateDatabase>
+					<Item>cheap-research.sql</Item>
+				</UpdateDatabase>
+				<UIScripts>
+					<Item>ui/harness.js</Item>
+				</UIScripts>
+			</Actions>
+		</ActionGroup>
+	</ActionGroups>
+</Mod>
